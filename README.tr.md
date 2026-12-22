@@ -38,7 +38,7 @@ TLS her TCP portunda, düz HTTP ise 80 portunda işlenir. keendpi kendisi hiçbi
 
 | Entware mimarisi (`opkg print-architecture`) | Durum |
 |---|---|
-| `aarch64-3.10` | Test edildi: Keenetic Hopper KN-3811, KeeneticOS 5.1 |
+| `aarch64-3.10` | Test edildi: Keenetic Hopper KN-3811, KeeneticOS 5.1 ve 5.2 |
 | `mipsel-3.4` | Derleniyor; test edilmedi |
 | `mips-3.4` (big-endian) | Desteklenmiyor |
 

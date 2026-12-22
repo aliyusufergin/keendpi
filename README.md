@@ -38,7 +38,7 @@ TLS is handled on any TCP port, and plain HTTP on port 80. keendpi makes no outb
 
 | Entware architecture (`opkg print-architecture`) | Status |
 |---|---|
-| `aarch64-3.10` | Tested: Keenetic Hopper KN-3811, KeeneticOS 5.1 |
+| `aarch64-3.10` | Tested: Keenetic Hopper KN-3811, KeeneticOS 5.1 and 5.2 |
 | `mipsel-3.4` | Builds; untested |
 | `mips-3.4` (big-endian) | Not supported |
 
